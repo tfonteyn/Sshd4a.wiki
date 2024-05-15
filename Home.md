@@ -1,3 +1,7 @@
+## Authentication methods.
+
+The Settings screen provides individual switches to enable/disable all 3 methods.
+
 ### Public key authentication
 
 This is the preferred (at least it is mine) method for giving access. Use the option menu to import a prepared "authorized_keys" file.
