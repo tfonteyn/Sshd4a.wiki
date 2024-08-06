@@ -1,3 +1,25 @@
+## Startup options.
+
+The Settings screen provides the following switches:
+
+1. Start the service when your device is booted.
+2. Start the service when this app is launched.
+3. Allow starting the service by an external Intent.
+
+   When enabled, the below Intents can be used to start/stop the service.
+
+   Make sure options (1) and (2) above are both switched **OFF**
+          
+        am start -a com.hardbacknutter.sshd.fg.START
+
+        am start -a com.hardbacknutter.sshd.fg.STOP
+
+4. Foreground Service.
+
+   The service will keep running even when this app is in the background. This is essential for using option (1) and very useful when using options (2) or (3).
+
+Note it is the users (your) responsibility to set the desired combination of the above switches.
+
 ## Authentication methods.
 
 The Settings screen provides individual switches to enable/disable all 3 methods.
