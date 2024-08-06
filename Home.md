@@ -6,7 +6,7 @@ The Settings screen provides the following switches:
 2. Start the service when this app is launched.
 3. Allow starting the service by an external Intent.
 
-   When enabled, the below Intents can be used to start/stop the service.
+   When enabled, the below Intents can be used to start/stop the service. There is no additional security; any app can send these intents when the option is enabled.
 
    Make sure options (1) and (2) above are both switched **OFF**
           
@@ -30,7 +30,7 @@ This is the preferred (at least it is mine) method for giving access. Use the op
 
 ### Single-use password
 
-An alternative authentication method will will print a single-user 8 character password in the log on screen. The user name is irrelevant. You will obviously need access to the device screen to see the required password.
+An alternative authentication method which will print a single-user 8 character password in the log on screen. The user name is irrelevant. You will obviously need access to the device screen to see the required password.
 
 ### User and password
 
