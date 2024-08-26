@@ -37,5 +37,12 @@ An alternative authentication method which will print a single-user 8 character 
 The password is stored as an SHA-512 (and base64) hash only. There is no "reverse-engineering" possible to retrieve the password you set.
 On the other hand, anyone who can login to the SSH shell, can simply remove the password so it should **NOT** be seen as super-secure. The main/only reason for it's existence is for users who don't want to set-up public key access ("authorized_keys")
 
+## Tips
+
+### Accessing a USB mounted disk
+In theory android can only access "FAT32" and "ext4" partitions, but as I understand different vendors might enhance and/or add dedicated support for others. If your "exFat" formatted external device is not accessible from sshd4a but potentially *is* working from for example "My Files" or some other file-manager, reformat it (after copying your files elsewhere!) to either "FAT32" and "ext4" format and try again.
+Other than that, make sure to enable "full file access" as explained on the project page.
+Obviously your phone needs to support OTG but that should be a given on any modern device.
+
 
 
