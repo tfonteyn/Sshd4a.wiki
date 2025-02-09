@@ -27,6 +27,11 @@ The Settings screen provides individual switches to enable/disable all 3 methods
 ### Public key authentication
 
 This is the preferred (at least it is mine) method for giving access. Use the option menu to import a prepared "authorized_keys" file.
+You can also add/edit the "authorized_keys" file directly (be careful!). Its location is
+
+    /data/data/com.hardbacknutter.sshd/files/.dropbear/
+
+The "/data/data" prefix **might** be different depending on device vendor, but the "files" directory is the default home directory if you login over ssh.
 
 ### Single-use password
 
