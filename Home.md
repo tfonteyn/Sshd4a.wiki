@@ -1,3 +1,7 @@
+Please do **NOT** request implementing some sort of root access. 
+Such requests **will be closed** immediately.
+
+
 ## Startup options.
 
 The Settings screen provides the following switches:
