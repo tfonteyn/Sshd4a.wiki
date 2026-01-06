@@ -53,5 +53,6 @@ In theory android can only access "FAT32" and "ext4" partitions, but as I unders
 Other than that, make sure to enable "full file access" as explained on the project page.
 Obviously your phone needs to support OTG but that should be a given on any modern device.
 
-
+### An ftp `rename` often does not work.
+This is due to how Android uses virtual file systems, making it quite likely you are trying a rename across two different file-systems. This will fail. The workaround is to use the ftp `cp` (copy) command, followed by an `rm` (delete). An in depth explanation can be found in [issue 27](https://github.com/tfonteyn/Sshd4a/issues/27).
 
