@@ -56,3 +56,23 @@ Obviously your phone needs to support OTG but that should be a given on any mode
 ### An ftp `rename` often does not work.
 This is due to how Android uses virtual file systems, making it quite likely you are trying a rename across two different file-systems. This will fail. The workaround is to use the ftp `cp` (copy) command, followed by an `rm` (delete). An in depth explanation can be found in [issue 27](https://github.com/tfonteyn/Sshd4a/issues/27).
 
+### Using `sshfs`
+Using a standard setup with public key or passwords and the home dir set to the standard `/data/user/0/com.hardbacknutter.sshd/files`
+
+From a Linux client:
+
+    mkdir ~/phonefs
+
+    sshfs me@192.168.0.213:/data/user/0/com.hardbacknutter.sshd/files /home/myself/phonefs -p 2222
+
+- `me` is just a place holder, not used by sshd4a (unless you use a master user/password).
+- `myself` local Linux obviously
+- `user` the android hard-coded user directory (as long as you don't use enterprise-android with multi-user)
+
+The important bit is specifying the full path of which directory you want to mount; /data/user/....
+
+Other directories can also be used of course:
+
+     sshfs me@192.168.0.213:/storage/emulated/0 /home/myself/phonefs -p 2222
+
+
